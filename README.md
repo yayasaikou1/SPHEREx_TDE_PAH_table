@@ -18,11 +18,11 @@
 | `dec_deg` | deg | ICRS declination of the transient or control galaxy |
 | `z` | Dimensionless | Galaxy redshift |
 | `log_mstar` | dex | Logarithmic stellar mass, log₁₀(M★/M☉) |
-| `log_mstar_err_lo` | dex | Stellar mass offset to the 16th percentile (hosts) or lower catalog bound (controls) |
-| `log_mstar_err_hi` | dex | Stellar mass offset to the 84th percentile (hosts) or upper catalog bound (controls) |
+| `log_mstar_err_lo` | dex | Lower uncertainty on Stellar mass |
+| `log_mstar_err_hi` | dex | Upper uncertainty on Stellar mass |
 | `u_minus_r_rest` | AB mag | Rest-frame (u − r) color |
-| `u_minus_r_rest_err_lo` | mag | Color offset to the 16th percentile (`tde_hosts.csv` only) |
-| `u_minus_r_rest_err_hi` | mag | Color offset to the 84th percentile (`tde_hosts.csv` only) |
+| `u_minus_r_rest_err_lo` | mag | Lower uncertainty on Color (`tde_hosts.csv` only) |
+| `u_minus_r_rest_err_hi` | mag | Upper uncertainty on Color (`tde_hosts.csv` only) |
 | `color_region` | Category | `blue` = blue cloud, `green` = green valley, `red` = red sequence |
 | `in_matched_sample` | Flag | TDE host in the matched sample (1 = yes, 0 = no) |
 | `n_detected_epochs` | Count | Number of epochs with a PAH detection |
@@ -45,5 +45,3 @@
 | `F_red` | erg s⁻¹ cm⁻² | Integrated red-wing flux (3.40 μm aliphatic feature and 3.47 μm plateau) |
 | `F_red_err_lo` | erg s⁻¹ cm⁻² | Lower uncertainty on `F_red` |
 | `F_red_err_hi` | erg s⁻¹ cm⁻² | Upper uncertainty on `F_red` |
-
-Fluxes are posterior medians with central 68.27% credible intervals. All lower and upper uncertainties are positive offsets from the reported value.
